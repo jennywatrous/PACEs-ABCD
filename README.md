@@ -6,4 +6,4 @@ You will need to run the setup to create your dataset, then run this code to cre
 
 The manuscript associated has been accepted. Please cite: 
 
-Watrous, J. N. H., Yu, D., Kerr, K., Baraldi, A., & Morris, A. S. (In press). Protective childhood experiences and mental health and prosocial behavior in the ABCD Study: PACEs-ABCD. <i>Journal of Early Adolescence </i>.
+Watrous, J. N. H., Yu, D., Kerr, K., Baraldi, A., & Morris, A. S. (2026). Protective childhood experiences and mental health and prosocial behavior in the ABCD Study: PACEs-ABCD. <i>Journal of Early Adolescence </i>. https://doi.org/10.1177/02724316261513349
